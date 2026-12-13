@@ -1,0 +1,80 @@
+@import "tailwindcss";
+@import "maplibre-gl/dist/maplibre-gl.css";
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+  color: #0f172a;
+  background-color: #f1f5f9;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle MapLibre control restyling to match floating chrome */
+.maplibregl-ctrl-group {
+  border-radius: 10px !important;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.08) !important;
+  border: 1px solid rgba(226, 232, 240, 0.9) !important;
+  overflow: hidden;
+}
+
+.maplibregl-ctrl-attrib.maplibregl-compact {
+  background: rgba(255, 255, 255, 0.85) !important;
+  backdrop-filter: blur(8px);
+}
+
+.maplibregl-popup-content {
+  border-radius: 10px !important;
+  padding: 8px 11px !important;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.14) !important;
+  border: 1px solid rgba(226, 232, 240, 0.95) !important;
+}
+
+/* Custom slim range input for floating timeline */
+input[type="range"].timeline-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+}
+input[type="range"].timeline-slider::-webkit-slider-runnable-track {
+  height: 4px;
+  border-radius: 9999px;
+  background: #e2e8f0;
+}
+input[type="range"].timeline-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 14px;
+  width: 14px;
+  margin-top: -5px;
+  border-radius: 9999px;
+  background: #0f172a;
+  border: 2px solid #ffffff;
+  box-shadow: 0 1px 4px rgba(15, 23, 42, 0.3);
+  cursor: pointer;
+}
+
+/* Crisp, proportional KaTeX math layout inside editorial cards and tables */
+.math-inline .katex {
+  font-size: 1.04em;
+}
+
+.math-display .katex {
+  font-size: 1.04em;
+}
+
+.math-display .katex-display {
+  margin: 0.25rem 0;
+  text-align: left;
+}
+
+.math-display .katex-display > .katex {
+  text-align: left;
+  white-space: nowrap;
+}

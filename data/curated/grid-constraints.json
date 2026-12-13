@@ -1,0 +1,357 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ie-greater-dublin",
+        "name": "Greater Dublin Grid Corridor",
+        "countryCode": "IE",
+        "tso": "EirGrid / CRU",
+        "severity": "moratorium_strict",
+        "typicalWaitYears": "5-10+ (policy gated)",
+        "headline": "CRU Decision CRU/2025236 requires >=10 MVA sites to bring dispatchable generation/storage and >=1 MVA sites to match 80% annual demand with additional Irish renewables.",
+        "lastVerified": "2026-12",
+        "sources": ["https://www.cru.ie/", "https://www.eirgrid.ie/"],
+        "scope": "corridor",
+        "centroid": [-6.35, 53.36]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-6.65, 53.18], [-6.08, 53.18], [-6.08, 53.52], [-6.65, 53.52], [-6.65, 53.18]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "uk-west-london-thames",
+        "name": "West London / Slough / Thames Valley Corridor",
+        "countryCode": "UK",
+        "tso": "NESO / SSEN / UKPN",
+        "severity": "severe_bottleneck",
+        "typicalWaitYears": "5-10+ (Gate 2 reformed)",
+        "headline": "Exhausted 275/400 kV capacity across Slough, Hayes, Hillingdon, and West London; NESO Connections Reform (Gate 2) enforces readiness and deliverability gating.",
+        "lastVerified": "2026-12",
+        "sources": ["https://www.neso.energy/", "https://www.gov.uk/"],
+        "scope": "corridor",
+        "centroid": [-0.52, 51.51]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-0.95, 51.34], [0.15, 51.34], [0.15, 51.73], [-0.95, 51.73], [-0.95, 51.34]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "nl-noord-holland-amsterdam",
+        "name": "Amsterdam / Noord-Holland & Middenmeer (Netcongestie)",
+        "countryCode": "NL",
+        "tso": "TenneT / Liander",
+        "severity": "moratorium_strict",
+        "typicalWaitYears": "8-10+ (scarcity to ~2036)",
+        "headline": "Acute grid congestion (netcongestie): Noord-Holland declared full for large loads with structural bottlenecks projected through ~2036 plus municipal DC caps.",
+        "lastVerified": "2026-12",
+        "sources": ["https://www.tennet.eu/", "https://www.liander.nl/"],
+        "scope": "corridor",
+        "centroid": [4.92, 52.52]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [4.55, 52.20], [5.25, 52.20], [5.25, 52.92], [4.55, 52.92], [4.55, 52.20]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "es-madrid-metro",
+        "name": "Madrid Metro Grid Corridor",
+        "countryCode": "ES",
+        "tso": "Red Electrica (REE) / MITECO",
+        "severity": "severe_bottleneck",
+        "typicalWaitYears": "4-8 (node saturated)",
+        "headline": "Over 83% of Spanish transmission nodes saturated; Spain's 2026 Royal Decree (>10 MW DCs) requires up to 80% hourly-matched renewables plus EU 'A' water efficiency (~0.1 L/kWh).",
+        "lastVerified": "2026-12",
+        "sources": ["https://www.ree.es/", "https://www.miteco.gob.es/"],
+        "scope": "corridor",
+        "centroid": [-3.55, 40.50]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-3.95, 40.25], [-3.15, 40.25], [-3.15, 40.72], [-3.95, 40.72], [-3.95, 40.25]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "es-aragon-ebro",
+        "name": "Aragon / Zaragoza-Huesca Hyperscale Corridor",
+        "countryCode": "ES",
+        "tso": "Red Electrica (REE) / MITECO",
+        "severity": "severe_bottleneck",
+        "typicalWaitYears": "4-7 (substation queue)",
+        "headline": "Rapid multi-GW cloud buildout competing for congested REE nodes; subject to Spain's 2026 Royal Decree (>10 MW) hourly renewable and ~0.1 L/kWh water efficiency rules.",
+        "lastVerified": "2026-12",
+        "sources": ["https://www.ree.es/", "https://www.miteco.gob.es/"],
+        "scope": "corridor",
+        "centroid": [-0.78, 41.66]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-1.30, 41.12], [-0.25, 41.12], [-0.25, 42.22], [-1.30, 42.22], [-1.30, 41.12]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "de-frankfurt-rhine-main",
+        "name": "Frankfurt / Rhine-Main Grid Core",
+        "countryCode": "DE",
+        "tso": "TenneT / Amprion / Mainova",
+        "severity": "severe_bottleneck",
+        "typicalWaitYears": "6-10",
+        "headline": "Saturated FLAP-D hub with 6 to 10 year large-load connection queues driving hyperscalers toward Hanau, Rhineland (Bedburg), and Brandenburg.",
+        "lastVerified": "2026-12",
+        "sources": ["https://www.amprion.net/", "https://www.tennet.eu/"],
+        "scope": "corridor",
+        "centroid": [8.75, 50.10]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [8.20, 49.85], [9.20, 49.85], [9.20, 50.32], [8.20, 50.32], [8.20, 49.85]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "fr-paris-idf",
+        "name": "Paris / Ile-de-France HV Corridor",
+        "countryCode": "FR",
+        "tso": "RTE / Enedis",
+        "severity": "constrained",
+        "typicalWaitYears": "3-6",
+        "headline": "Multi-GW AI and cloud connection requests straining Essonne, Les Ulis, and northern Paris high-voltage substations.",
+        "lastVerified": "2026-12",
+        "sources": ["https://www.rte-france.com/"],
+        "scope": "corridor",
+        "centroid": [2.35, 48.80]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [1.90, 48.55], [2.75, 48.55], [2.75, 49.05], [1.90, 49.05], [1.90, 48.55]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "no-statnett-national",
+        "name": "Norway — Statnett National Reservation Pause",
+        "countryCode": "NO",
+        "tso": "Statnett",
+        "severity": "moratorium_strict",
+        "typicalWaitYears": "Paused through mid-2027",
+        "headline": "Statnett paused new grid capacity reservations and technical approvals for data centers (slated through mid-2027) after requests surpassed 31 GW vs ~25 GW peak demand.",
+        "lastVerified": "2026-12",
+        "sources": ["https://www.statnett.no/"],
+        "scope": "national",
+        "centroid": [10.45, 59.85]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [5.0, 58.0], [11.8, 58.0], [11.8, 61.2], [5.0, 61.2], [5.0, 58.0]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "se-stockholm-se3",
+        "name": "Stockholm / Central-South Sweden (SE3)",
+        "countryCode": "SE",
+        "tso": "Svenska kraftnat",
+        "severity": "constrained",
+        "typicalWaitYears": "3-5",
+        "headline": "North-to-south transmission bottleneck separating northern hydro/wind surplus (SE1/SE2) from load growth around Stockholm and Malardalen (SE3).",
+        "lastVerified": "2026-12",
+        "sources": ["https://www.svk.se/"],
+        "scope": "corridor",
+        "centroid": [17.45, 59.45]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [15.6, 58.85], [18.5, 58.85], [18.5, 60.85], [15.6, 60.85], [15.6, 58.85]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "dk-zealand-dk2",
+        "name": "Greater Copenhagen / Zealand (DK2)",
+        "countryCode": "DK",
+        "tso": "Energinet",
+        "severity": "moderate_upgrade",
+        "typicalWaitYears": "2-4",
+        "headline": "Localized high-voltage reinforcement queues around Hoje-Taastrup, Koge, and Roskilde, actively managed via grid expansion.",
+        "lastVerified": "2026-12",
+        "sources": ["https://en.energinet.dk/"],
+        "scope": "corridor",
+        "centroid": [12.15, 55.62]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [11.6, 55.35], [12.65, 55.35], [12.65, 55.90], [11.6, 55.90], [11.6, 55.35]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "fi-helsinki-espoo",
+        "name": "Helsinki / Espoo District-Heat Grid Zone",
+        "countryCode": "FI",
+        "tso": "Fingrid",
+        "severity": "moderate_upgrade",
+        "typicalWaitYears": "2-4",
+        "headline": "Active HV substation reinforcement supporting large campuses paired with Fortum district waste-heat recovery.",
+        "lastVerified": "2026-12",
+        "sources": ["https://www.fingrid.fi/"],
+        "scope": "corridor",
+        "centroid": [24.65, 60.22]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [24.15, 60.05], [25.25, 60.05], [25.25, 60.45], [24.15, 60.45], [24.15, 60.05]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "lu-structural-import",
+        "name": "Luxembourg — Structural DE-LU Import Grid",
+        "countryCode": "LU",
+        "tso": "Creos",
+        "severity": "structural_small_grid",
+        "typicalWaitYears": "Policy / EIA gated",
+        "headline": "Luxembourg imports ~76-80% of its electricity (DE-LU zone); a single hyperscale campus such as Google Bissen (~950 GWh/yr) equals ~15% of national demand.",
+        "lastVerified": "2026-12",
+        "sources": ["https://www.creos-net.lu/"],
+        "scope": "national",
+        "centroid": [6.13, 49.75]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [5.72, 49.44], [6.54, 49.44], [6.54, 50.18], [5.72, 50.18], [5.72, 49.44]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "is-structural-isolated",
+        "name": "Iceland — Isolated Hydro/Geothermal Grid",
+        "countryCode": "IS",
+        "tso": "Landsnet",
+        "severity": "structural_small_grid",
+        "typicalWaitYears": "Firm power constrained",
+        "headline": "Near-100% renewable grid, but firm hydro/geothermal capacity is heavily committed to heavy industry with occasional dry-year curtailment for non-firm loads.",
+        "lastVerified": "2026-12",
+        "sources": ["https://www.landsnet.is/"],
+        "scope": "national",
+        "centroid": [-19.0, 64.9]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-24.5, 63.3], [-13.5, 63.3], [-13.5, 66.6], [-24.5, 66.6], [-24.5, 63.3]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ee-structural-baltic",
+        "name": "Estonia — Compact National Grid",
+        "countryCode": "EE",
+        "tso": "Elering",
+        "severity": "structural_small_grid",
+        "typicalWaitYears": "3-5 (large loads)",
+        "headline": "Small ~1.5 GW national peak grid limits single >100 MW loads; post-2025 Baltic continental synchronization boosts grid resilience.",
+        "lastVerified": "2026-12",
+        "sources": ["https://elering.ee/"],
+        "scope": "national",
+        "centroid": [25.0, 58.7]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [21.8, 57.5], [28.2, 57.5], [28.2, 59.7], [21.8, 59.7], [21.8, 57.5]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "lv-structural-baltic",
+        "name": "Latvia — Compact National Grid",
+        "countryCode": "LV",
+        "tso": "AST",
+        "severity": "structural_small_grid",
+        "typicalWaitYears": "3-5 (large loads)",
+        "headline": "Small ~1.4 GW national peak grid limits single >100 MW loads.",
+        "lastVerified": "2026-12",
+        "sources": ["https://www.ast.lv/"],
+        "scope": "national",
+        "centroid": [24.6, 56.9]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [20.9, 55.6], [28.2, 55.6], [28.2, 58.1], [20.9, 58.1], [20.9, 55.6]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "lt-structural-baltic",
+        "name": "Lithuania — Compact National Grid",
+        "countryCode": "LT",
+        "tso": "Litgrid",
+        "severity": "structural_small_grid",
+        "typicalWaitYears": "3-5 (large loads)",
+        "headline": "Small ~2.4 GW national peak grid with high cross-border electricity imports.",
+        "lastVerified": "2026-12",
+        "sources": ["https://www.litgrid.eu/"],
+        "scope": "national",
+        "centroid": [23.9, 55.2]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [20.9, 53.9], [26.8, 53.9], [26.8, 56.4], [20.9, 56.4], [20.9, 53.9]
+        ]]
+      }
+    }
+  ]
+}

@@ -1,0 +1,492 @@
+{
+  "uk-thames": {
+    "waterRegionId": "uk-thames",
+    "regionName": "Thames Valley & Greater London",
+    "countryCode": "UK",
+    "authority": "Thames Water",
+    "events": [
+      {
+        "year": 2022,
+        "startDate": "2022-08-24",
+        "endDate": "2022-11-22",
+        "authority": "Thames Water",
+        "level": "hosepipe_ban",
+        "summary": "Temporary Use Ban across London and the Thames Valley following the driest spring and summer since 1976.",
+        "sourceUrl": "https://www.thameswater.co.uk/"
+      },
+      {
+        "year": 2026,
+        "startDate": "2026-07-18",
+        "endDate": "2026-10-15",
+        "authority": "Thames Water",
+        "level": "hosepipe_ban",
+        "summary": "Widespread 2026 Temporary Use Ban during severe English drought affecting 11 major water utilities.",
+        "sourceUrl": "https://www.gov.uk/government/collections/water-situation-reports-for-england"
+      }
+    ]
+  },
+  "uk-affinity": {
+    "waterRegionId": "uk-affinity",
+    "regionName": "Hertfordshire, Lea Valley & Home Counties",
+    "countryCode": "UK",
+    "authority": "Affinity Water",
+    "events": [
+      {
+        "year": 2022,
+        "startDate": "2022-07-15",
+        "endDate": "2022-10-01",
+        "authority": "Affinity Water",
+        "level": "advisory",
+        "summary": "Heightened chalk-stream drought conservation alerts across Hertfordshire and the Lea catchment.",
+        "sourceUrl": "https://www.affinitywater.co.uk/"
+      },
+      {
+        "year": 2026,
+        "startDate": "2026-07-22",
+        "endDate": "2026-10-10",
+        "authority": "Affinity Water",
+        "level": "hosepipe_ban",
+        "summary": "Temporary Use Ban imposed in summer 2026 across stressed chalk-aquifer supply zones.",
+        "sourceUrl": "https://www.gov.uk/government/collections/water-situation-reports-for-england"
+      }
+    ]
+  },
+  "uk-southeast": {
+    "waterRegionId": "uk-southeast",
+    "regionName": "Berkshire, Surrey & South East England",
+    "countryCode": "UK",
+    "authority": "South East Water",
+    "events": [
+      {
+        "year": 2022,
+        "startDate": "2022-08-12",
+        "endDate": "2022-12-07",
+        "authority": "South East Water",
+        "level": "hosepipe_ban",
+        "summary": "Temporary Use Ban across Kent, Sussex, and parts of Berkshire/Surrey during 2022 heatwave drought.",
+        "sourceUrl": "https://www.southeastwater.co.uk/"
+      },
+      {
+        "year": 2023,
+        "startDate": "2023-06-26",
+        "endDate": "2023-07-28",
+        "authority": "South East Water",
+        "level": "hosepipe_ban",
+        "summary": "Short-term hosepipe ban in Kent and Sussex triggered by record June peak demand.",
+        "sourceUrl": "https://www.southeastwater.co.uk/"
+      },
+      {
+        "year": 2026,
+        "startDate": "2026-07-14",
+        "endDate": "2026-10-20",
+        "authority": "South East Water",
+        "level": "hosepipe_ban",
+        "summary": "2026 summer Temporary Use Ban across South East England drought zones.",
+        "sourceUrl": "https://www.gov.uk/government/collections/water-situation-reports-for-england"
+      }
+    ]
+  },
+  "uk-yorkshire": {
+    "waterRegionId": "uk-yorkshire",
+    "regionName": "Yorkshire & Leeds Basin",
+    "countryCode": "UK",
+    "authority": "Yorkshire Water",
+    "events": [
+      {
+        "year": 2022,
+        "startDate": "2022-08-26",
+        "endDate": "2022-12-06",
+        "authority": "Yorkshire Water",
+        "level": "hosepipe_ban",
+        "summary": "First Yorkshire hosepipe ban in 27 years after reservoir levels fell below 50%.",
+        "sourceUrl": "https://www.yorkshirewater.com/"
+      },
+      {
+        "year": 2026,
+        "startDate": "2026-07-25",
+        "endDate": "2026-10-08",
+        "authority": "Yorkshire Water",
+        "level": "hosepipe_ban",
+        "summary": "2026 drought Temporary Use Ban across Yorkshire supply areas.",
+        "sourceUrl": "https://www.gov.uk/government/collections/water-situation-reports-for-england"
+      }
+    ]
+  },
+  "uk-welsh": {
+    "waterRegionId": "uk-welsh",
+    "regionName": "South Wales (Newport & Cardiff)",
+    "countryCode": "UK",
+    "authority": "Dwr Cymru Welsh Water",
+    "events": [
+      {
+        "year": 2022,
+        "startDate": "2022-08-19",
+        "endDate": "2022-10-18",
+        "authority": "Dwr Cymru Welsh Water",
+        "level": "hosepipe_ban",
+        "summary": "Regional hosepipe ban in Pembrokeshire/West Wales with dry-weather advisories across South Wales.",
+        "sourceUrl": "https://www.dwrcymru.com/"
+      },
+      {
+        "year": 2026,
+        "startDate": "2026-08-01",
+        "endDate": "2026-10-05",
+        "authority": "Dwr Cymru Welsh Water",
+        "level": "hosepipe_ban",
+        "summary": "2026 drought Temporary Use Ban imposed across stressed Welsh catchments.",
+        "sourceUrl": "https://www.dwrcymru.com/"
+      }
+    ]
+  },
+  "ie-dublin": {
+    "waterRegionId": "ie-dublin",
+    "regionName": "Greater Dublin Area",
+    "countryCode": "IE",
+    "authority": "Uisce Eireann (Irish Water)",
+    "events": [
+      {
+        "year": 2023,
+        "startDate": "2023-06-05",
+        "endDate": "2023-07-01",
+        "authority": "Uisce Eireann",
+        "level": "advisory",
+        "summary": "Voluntary water conservation appeals across Greater Dublin following dry May-June spell; no statutory ban.",
+        "sourceUrl": "https://www.water.ie/"
+      },
+      {
+        "year": 2026,
+        "startDate": "2026-07-10",
+        "endDate": "2026-09-25",
+        "authority": "Uisce Eireann",
+        "level": "water_conservation_order",
+        "summary": "Statutory Water Conservation Order (hosepipe ban) extended through September 2026 across 13 counties including Dublin.",
+        "sourceUrl": "https://www.water.ie/"
+      }
+    ]
+  },
+  "ie-louth-meath": {
+    "waterRegionId": "ie-louth-meath",
+    "regionName": "Meath & Louth (Drogheda Corridor)",
+    "countryCode": "IE",
+    "authority": "Uisce Eireann (Irish Water)",
+    "events": [
+      {
+        "year": 2026,
+        "startDate": "2026-07-10",
+        "endDate": "2026-09-25",
+        "authority": "Uisce Eireann",
+        "level": "water_conservation_order",
+        "summary": "Covered by Uisce Eireann's summer 2026 Water Conservation Order across eastern counties.",
+        "sourceUrl": "https://www.water.ie/"
+      }
+    ]
+  },
+  "es-aragon-ebro": {
+    "waterRegionId": "es-aragon-ebro",
+    "regionName": "Aragon / Ebro River Basin",
+    "countryCode": "ES",
+    "authority": "Confederacion Hidrografica del Ebro (CHE) & MITECO",
+    "events": [
+      {
+        "year": 2023,
+        "startDate": "2023-04-01",
+        "endDate": "2023-11-30",
+        "authority": "CHE Ebro",
+        "level": "basin_emergency",
+        "summary": "Prolonged Ebro sub-basin emergency/alert scarcity reducing agricultural allocations across Zaragoza and Huesca.",
+        "sourceUrl": "https://www.chebro.es/"
+      },
+      {
+        "year": 2024,
+        "startDate": "2024-03-01",
+        "endDate": "2024-09-30",
+        "authority": "CHE Ebro",
+        "level": "advisory",
+        "summary": "Persistent drought scarcity indices in lower Ebro and Pyrenean tributaries during spring-summer 2024.",
+        "sourceUrl": "https://www.chebro.es/"
+      },
+      {
+        "year": 2026,
+        "startDate": "2026-01-01",
+        "endDate": "2026-12-31",
+        "authority": "MITECO",
+        "level": "basin_emergency",
+        "summary": "Spain's 2026 Royal Decree enforces EU 'A' water efficiency (~0.1 L/kWh) for new >10 MW data centers amid recurring Ebro scarcity.",
+        "sourceUrl": "https://www.miteco.gob.es/"
+      }
+    ]
+  },
+  "es-madrid-tajo": {
+    "waterRegionId": "es-madrid-tajo",
+    "regionName": "Community of Madrid / Tagus Basin",
+    "countryCode": "ES",
+    "authority": "Canal de Isabel II & CHT Tajo",
+    "events": [
+      {
+        "year": 2023,
+        "startDate": "2023-07-01",
+        "endDate": "2023-10-15",
+        "authority": "Canal de Isabel II",
+        "level": "advisory",
+        "summary": "Summer conservation campaigns and reclaimed-water mandates; mountain reservoirs avoided domestic hosepipe bans.",
+        "sourceUrl": "https://www.canaldeisabelsegunda.es/"
+      },
+      {
+        "year": 2026,
+        "startDate": "2026-01-01",
+        "endDate": "2026-12-31",
+        "authority": "MITECO & Canal de Isabel II",
+        "level": "advisory",
+        "summary": "Spain's 2026 Royal Decree mandates ~0.1 L/kWh water efficiency for new >10 MW data centers in Madrid and nationwide.",
+        "sourceUrl": "https://www.miteco.gob.es/"
+      }
+    ]
+  },
+  "fr-ile-de-france": {
+    "waterRegionId": "fr-ile-de-france",
+    "regionName": "Paris / Ile-de-France",
+    "countryCode": "FR",
+    "authority": "Prefecture / VigiEau",
+    "events": [
+      {
+        "year": 2022,
+        "startDate": "2022-07-22",
+        "endDate": "2022-10-20",
+        "authority": "VigiEau / Seine-Normandie",
+        "level": "hosepipe_ban",
+        "summary": "Prefectural 'Alerte' and 'Alerte renforcee' decrees restricting daytime watering and industrial abstraction across Essonne and Seine-et-Marne.",
+        "sourceUrl": "https://vigieau.gouv.fr/"
+      },
+      {
+        "year": 2023,
+        "startDate": "2023-06-15",
+        "endDate": "2023-09-30",
+        "authority": "VigiEau / Seine-Normandie",
+        "level": "advisory",
+        "summary": "Summer 'Vigilance' and localized 'Alerte' restrictions across southern Ile-de-France aquifers.",
+        "sourceUrl": "https://vigieau.gouv.fr/"
+      }
+    ]
+  },
+  "fr-marseille": {
+    "waterRegionId": "fr-marseille",
+    "regionName": "Marseille / Bouches-du-Rhone",
+    "countryCode": "FR",
+    "authority": "Prefecture / VigiEau",
+    "events": [
+      {
+        "year": 2022,
+        "startDate": "2022-06-01",
+        "endDate": "2022-11-15",
+        "authority": "VigiEau",
+        "level": "basin_emergency",
+        "summary": "Extended 'Alerte renforcee' and 'Crise' drought restrictions across Provence catchments.",
+        "sourceUrl": "https://vigieau.gouv.fr/"
+      },
+      {
+        "year": 2023,
+        "startDate": "2023-05-15",
+        "endDate": "2023-10-31",
+        "authority": "VigiEau",
+        "level": "basin_emergency",
+        "summary": "Multi-month 'Alerte' and 'Crise' restrictions across Bouches-du-Rhone.",
+        "sourceUrl": "https://vigieau.gouv.fr/"
+      }
+    ]
+  },
+  "de-hesse-rhine": {
+    "waterRegionId": "de-hesse-rhine",
+    "regionName": "Frankfurt / Rhine-Main & Rhineland",
+    "countryCode": "DE",
+    "authority": "Hessisches Landesamt / Municipal Waterworks",
+    "events": [
+      {
+        "year": 2022,
+        "startDate": "2022-07-15",
+        "endDate": "2022-09-30",
+        "authority": "Hesse & NRW Municipalities",
+        "level": "advisory",
+        "summary": "Localized municipal irrigation restrictions and historic low Rhine river levels affecting cooling-water intake permits.",
+        "sourceUrl": "https://www.umweltbundesamt.de/"
+      }
+    ]
+  },
+  "de-brandenburg": {
+    "waterRegionId": "de-brandenburg",
+    "regionName": "Berlin & Brandenburg",
+    "countryCode": "DE",
+    "authority": "LfU Brandenburg",
+    "events": [
+      {
+        "year": 2022,
+        "startDate": "2022-06-20",
+        "endDate": "2022-09-25",
+        "authority": "Brandenburg Districts",
+        "level": "hosepipe_ban",
+        "summary": "Surface-water abstraction bans and daytime garden-watering bans across dry sandy Brandenburg basins.",
+        "sourceUrl": "https://lfu.brandenburg.de/"
+      }
+    ]
+  },
+  "nl-noord-holland": {
+    "waterRegionId": "nl-noord-holland",
+    "regionName": "Noord-Holland, Amsterdam & Groningen",
+    "countryCode": "NL",
+    "authority": "LCW / Rijkswaterstaat",
+    "events": [
+      {
+        "year": 2022,
+        "startDate": "2022-08-03",
+        "endDate": "2022-10-06",
+        "authority": "LCW National Water Shortage",
+        "level": "basin_emergency",
+        "summary": "National Level 2 'Actual Water Shortage' declared across the Netherlands; heightened scrutiny over potable water use by hyperscale campuses.",
+        "sourceUrl": "https://www.rijkswaterstaat.nl/"
+      }
+    ]
+  },
+  "be-wallonia-brussels": {
+    "waterRegionId": "be-wallonia-brussels",
+    "regionName": "Brussels, Wallonia & Flanders",
+    "countryCode": "BE",
+    "authority": "SPW Wallonie / VMM Flanders",
+    "events": [
+      {
+        "year": 2022,
+        "startDate": "2022-07-20",
+        "endDate": "2022-09-30",
+        "authority": "VMM / SPW",
+        "level": "hosepipe_ban",
+        "summary": "Regional surface-water extraction bans and non-essential water restrictions during 2022 drought.",
+        "sourceUrl": "https://www.vmm.be/"
+      }
+    ]
+  },
+  "lu-national": {
+    "waterRegionId": "lu-national",
+    "regionName": "Luxembourg",
+    "countryCode": "LU",
+    "authority": "Administration de la gestion de l'eau (AGE)",
+    "events": [
+      {
+        "year": 2022,
+        "startDate": "2022-07-25",
+        "endDate": "2022-09-20",
+        "authority": "AGE Luxembourg",
+        "level": "advisory",
+        "summary": "Orange vigilance drought alert restricting non-essential municipal watering and scrutinizing industrial water permits (including Bissen review).",
+        "sourceUrl": "https://eau.gouvernement.lu/"
+      }
+    ]
+  },
+  "ch-national": {
+    "waterRegionId": "ch-national",
+    "regionName": "Zurich & Geneva Basins",
+    "countryCode": "CH",
+    "authority": "FOEN / Cantonal Water Authorities",
+    "events": [
+      {
+        "year": 2022,
+        "startDate": "2022-07-20",
+        "endDate": "2022-09-10",
+        "authority": "Cantonal Authorities",
+        "level": "advisory",
+        "summary": "Localized stream-abstraction limits during hot summer 2022; major Alpine lakes maintained municipal supply.",
+        "sourceUrl": "https://www.bafu.admin.ch/"
+      }
+    ]
+  },
+  "at-national": {
+    "waterRegionId": "at-national",
+    "regionName": "Vienna & Upper Austria",
+    "countryCode": "AT",
+    "authority": "BML / Regional Water Boards",
+    "events": [
+      {
+        "year": 2022,
+        "startDate": "2022-07-15",
+        "endDate": "2022-08-30",
+        "authority": "Regional Water Boards",
+        "level": "advisory",
+        "summary": "Dry summer soil moisture deficits in eastern Austria; Danube and Alpine spring supply avoided major municipal bans.",
+        "sourceUrl": "https://www.bml.gv.at/"
+      }
+    ]
+  },
+  "se-central": {
+    "waterRegionId": "se-central",
+    "regionName": "Central & Southern Sweden",
+    "countryCode": "SE",
+    "authority": "SMHI & Municipal Water Utilities",
+    "events": [
+      {
+        "year": 2023,
+        "startDate": "2023-06-12",
+        "endDate": "2023-07-20",
+        "authority": "Municipal Utilities",
+        "level": "advisory",
+        "summary": "Localized summer watering bans on islands and small southern groundwater aquifers; Lake Malaren and northern rivers remained abundant.",
+        "sourceUrl": "https://www.smhi.se/"
+      }
+    ]
+  },
+  "no-national": {
+    "waterRegionId": "no-national",
+    "regionName": "Norway (Oslo, Telemark & West)",
+    "countryCode": "NO",
+    "authority": "NVE / Municipalities",
+    "events": []
+  },
+  "dk-east": {
+    "waterRegionId": "dk-east",
+    "regionName": "Zealand & Jutland, Denmark",
+    "countryCode": "DK",
+    "authority": "Danish EPA / Municipalities",
+    "events": [
+      {
+        "year": 2023,
+        "startDate": "2023-06-10",
+        "endDate": "2023-07-05",
+        "authority": "Municipal Waterworks",
+        "level": "advisory",
+        "summary": "Dry early summer 2023 groundwater conservation notices in Zealand and East Jutland.",
+        "sourceUrl": "https://mst.dk/"
+      }
+    ]
+  },
+  "fi-south": {
+    "waterRegionId": "fi-south",
+    "regionName": "Southern Finland (Helsinki & Hamina)",
+    "countryCode": "FI",
+    "authority": "SYKE Finland",
+    "events": []
+  },
+  "is-national": {
+    "waterRegionId": "is-national",
+    "regionName": "Iceland",
+    "countryCode": "IS",
+    "authority": "Environment Agency of Iceland",
+    "events": []
+  },
+  "ee-national": {
+    "waterRegionId": "ee-national",
+    "regionName": "Estonia",
+    "countryCode": "EE",
+    "authority": "Estonian Environment Agency",
+    "events": []
+  },
+  "lv-national": {
+    "waterRegionId": "lv-national",
+    "regionName": "Latvia",
+    "countryCode": "LV",
+    "authority": "LEGMC Latvia",
+    "events": []
+  },
+  "lt-national": {
+    "waterRegionId": "lt-national",
+    "regionName": "Lithuania",
+    "countryCode": "LT",
+    "authority": "Lithuanian Hydrometeorological Service",
+    "events": []
+  }
+}

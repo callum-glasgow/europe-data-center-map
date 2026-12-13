@@ -1,0 +1,5 @@
+requests>=2.31.0
+shapely>=2.0.4
+numpy>=1.26.0
+tifffile>=2024.1.0
+pyogrio>=0.9.0

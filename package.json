@@ -1,0 +1,42 @@
+{
+  "name": "eu-datacenter-env-explorer",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "build:pages": "VITE_BASE_PATH=/europe-data-center-map/ bun run build",
+    "deploy:pages": "bash scripts/deploy_gh_pages.sh",
+    "preview": "vite preview",
+    "test": "bun test",
+    "refresh:data": ".venv/bin/python scripts/refresh_data.py --all",
+    "refresh:weather": ".venv/bin/python scripts/refresh_data.py --weather",
+    "refresh:grid": ".venv/bin/python scripts/refresh_data.py --grid",
+    "refresh:drought": ".venv/bin/python scripts/refresh_data.py --drought",
+    "refresh:validate": ".venv/bin/python scripts/refresh_data.py --validate",
+    "preprocess:layers": ".venv/bin/python scripts/preprocess_static_layers.py"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "katex": "^0.19.1",
+    "lucide-react": "^0.469.0",
+    "maplibre-gl": "^5.1.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "recharts": "^2.15.0",
+    "topojson-client": "^3.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.9",
+    "@types/bun": "latest",
+    "@types/katex": "^0.16.8",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@types/topojson-client": "^3.1.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tailwindcss": "^4.0.9",
+    "typescript": "^5.7.3",
+    "vite": "^6.1.0"
+  }
+}
